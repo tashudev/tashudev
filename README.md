@@ -15,30 +15,29 @@ I build AI-enabled software with an interest in agent reliability, retrieval, de
 
 ---
 
-## Featured AI engineering projects
+## Start here · Featured AI engineering projects
 
-### Agent Reliability Arena
+| Project | Try it | Current status |
+| --- | --- | --- |
+| [AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) | [Run the durable recovery demo](https://github.com/tashudev/ai-engineering-toolkit#new-durable-tool-call-recovery) | MIT; 14 synthetic scenarios, 78 automated tests on main |
+| [Agent Reliability Arena](https://github.com/tashudev/agent-reliability-arena) | [Open the live evidence workbench](https://tashudev.github.io/agent-reliability-arena/) | Public experimental preview; captured Llama tool decisions, verified actual MCP effects |
+| [AI Engineering Interview Notes](https://github.com/tashudev/ai-engineering-interview-notes) | [Read the three original notebooks](https://github.com/tashudev/ai-engineering-interview-notes#read-the-pdfs) | 100 illustrated pages on main; additional 30 pages in review |
 
-[**GitHub repository**](https://github.com/tashudev/agent-reliability-arena) · [**Live evidence dashboard**](https://tashudev.github.io/agent-reliability-arena/) · [Current review branch / PR](https://github.com/tashudev/agent-reliability-arena/pull/1)
+### Current work · December 27, 2026
 
-A reproducible MCP experiment that separates model intent from the effect actually committed to a fictional SQLite inventory. The published preview replays eight real Llama decisions: blind retries succeed in 5/8 cases, and independently verified execution in 8/8. The separate draft PR adds hosted Nemotron evidence, ordered multi-step workflow checks and developer contribution guidance. These are bounded experiments, not production reliability numbers or broad model rankings.
+- Toolkit: durable SQLite recovery merged. [Quickcheck PR #7](https://github.com/tashudev/ai-engineering-toolkit/pull/7) and [external-adapter effect-contract verifier PR #8](https://github.com/tashudev/ai-engineering-toolkit/pull/8) are separate green draft reviews (84 and 87 automated tests, respectively); these are not merged releases.
+- Arena: [hosted-model evidence PR #1](https://github.com/tashudev/agent-reliability-arena/pull/1) and [independent replay verifier PR #2](https://github.com/tashudev/agent-reliability-arena/pull/2) are separate green drafts. The verifier catches coordinated changes to result claims by replaying captured decisions over isolated MCP/SQLite. No new models are claimed for that replay.
+- Interview notes: [2027 field-notes PR #1](https://github.com/tashudev/ai-engineering-interview-notes/pull/1) preserves the existing 100 pages and adds six 5-page subject guides, 12 mock prompts and three runnable Python fixtures (14 tests, CI green).
 
-### AI Engineering Toolkit · Agent Reliability Lab
+**Want to contribute?** Run an existing fixture, report an unexpected result with the smallest reproducible input, or suggest a source-backed correction to the study notes. Please distinguish model behavior, runtime effects and test evidence. The provided reliability fixtures need no credentials or paid API access.
 
-**[Explore the runnable lab ↗](https://github.com/tashudev/ai-engineering-toolkit/tree/main/reliability-lab)** · [![Agent Reliability Lab CI](https://github.com/tashudev/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml/badge.svg?branch=main)](https://github.com/tashudev/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml) · [Verified CI run ↗](https://github.com/tashudev/ai-engineering-toolkit/actions/runs/51766199611)
+---
 
-A dependency-free Python fault-injection harness for agent tool calls: replay and deduplication, timeouts, cancellation, bounded retry, malformed responses, and uncertain side effects.
+## Reproducible case studies
 
-**[Interactive Incident Workbench →](https://github.com/tashudev/ai-engineering-toolkit/tree/main/reliability-lab#interactive-incident-workbench)** &nbsp;·&nbsp; [Standalone evidence replay HTML ↓](https://github.com/tashudev/ai-engineering-toolkit/blob/main/reliability-lab/replay.html) (download and open locally)
-
-| 14 scenarios | 34 regression &amp; API tests | 140 repeated invariant checks |
-| :---: | :---: | :---: |
-| Offline failure simulation | Python 3.11 &amp; 3.12 CI passed | Per runtime |
-
-All scenarios use synthetic, local transports, not live MCP or LLM providers.
-
-**[Technical article: A timeout is not a failed transaction →](./articles/reliable-ai-tool-calls.md)**  
-A reproducible case study in retry safety, operation identity and uncertain tool outcomes. [Read verification details ↗](https://github.com/tashudev/ai-engineering-toolkit/tree/main/reliability-lab#what-is-measured)
+- **[Toolkit: incident workbench](https://github.com/tashudev/ai-engineering-toolkit/tree/main/reliability-lab#interactive-incident-workbench)** — inspect a fictional tool-call failure, retries and uncertain side effects. [Durable SQLite recovery](https://github.com/tashudev/ai-engineering-toolkit/blob/main/reliability-lab/DURABLE_RECOVERY.md) uses real local subprocess crashes before or after commit, with a stable operation identity.
+- **[Arena: same model decisions, different policies](https://tashudev.github.io/agent-reliability-arena/)** — the published Llama pilot uses eight fictional cases; blind retries produced 5/8 correct final outcomes, verified execution 8/8. This is a controlled replay, not general LLM accuracy or production performance.
+- **[Technical article: A timeout is not a failed transaction](./articles/reliable-ai-tool-calls.md)** — understand the invariant before choosing a retry policy.
 
 ---
 
