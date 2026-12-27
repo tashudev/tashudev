@@ -1,3 +1,7 @@
+# Harshit Shah (Tashu) · AI Engineering
+
+**GitHub:** [@tashudev](https://github.com/tashudev) · **Portfolio:** [harshitshah.dev](https://harshitshah.dev)
+
 <div align="center">
 <img src="./assets/engineering-profile.svg" width="960" alt="Harshit Shah — AI engineering and open source; reliable AI, reproducible engineering." />
 </div>
@@ -11,7 +15,15 @@ I build AI-enabled software with an interest in agent reliability, retrieval, de
 
 ---
 
-## Featured project &nbsp; / &nbsp; Agent Reliability Lab
+## Featured AI engineering projects
+
+### Agent Reliability Arena
+
+[**GitHub repository**](https://github.com/tashudev/agent-reliability-arena) · [**Live evidence dashboard**](https://tashudev.github.io/agent-reliability-arena/) · [Current review branch / PR](https://github.com/tashudev/agent-reliability-arena/pull/1)
+
+A reproducible MCP experiment that separates model intent from the effect actually committed to a fictional SQLite inventory. The published preview replays eight real Llama decisions: blind retries succeed in 5/8 cases, and independently verified execution in 8/8. The separate draft PR adds hosted Nemotron evidence, ordered multi-step workflow checks and developer contribution guidance. These are bounded experiments, not production reliability numbers or broad model rankings.
+
+### AI Engineering Toolkit · Agent Reliability Lab
 
 **[Explore the runnable lab ↗](https://github.com/tashudev/ai-engineering-toolkit/tree/main/reliability-lab)** · [![Agent Reliability Lab CI](https://github.com/tashudev/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml/badge.svg?branch=main)](https://github.com/tashudev/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml) · [Verified CI run ↗](https://github.com/tashudev/ai-engineering-toolkit/actions/runs/51766199611)
 
@@ -33,7 +45,7 @@ A reproducible case study in retry safety, operation identity and uncertain tool
 ## 01 &nbsp; / &nbsp; Open-source engineering
 
 **Anarlog / Voice infrastructure** · **Merged upstream via [PR #9308 ↗](https://github.com/fastrepl/anarlog/pull/9308)**  
-_Added Gemini Transcribe 1 model support, generation-specific live/recorded pairing and regression coverage._ The merged successor explicitly credits my work from [original PR #9244](https://github.com/fastrepl/anarlog/pull/9244). [Companion catalog PR #9](https://github.com/fastrepl/model-catalog/pull/9) remains open with both review findings resolved; 21/21 tests, schema validation and build passed. Release availability is not yet confirmed.
+_Added Gemini Transcribe 1 model support, generation-specific live/recorded pairing and regression coverage._ The merged successor explicitly credits my work from [original PR #9244](https://github.com/fastrepl/anarlog/pull/9244). [Companion catalog PR #9](https://github.com/fastrepl/model-catalog/pull/9) remains open with both review findings resolved; 21/21 tests, schema validation and build passed. The Gemini transcription support shipped in [Anarlog Desktop v2.0.22](https://anarlog.so/changelog/desktop/2.0.22/), which credits my previous GitHub handle.
 
 **ClickHouse / Loom** · [Draft PR #6928 ↗](https://github.com/ClickHouse/loom/pull/6928)  
 _Bounded memory-search queries that preserve code anchors._
@@ -72,7 +84,7 @@ Delivery evidence, software telemetry and release verification workflows.
 **[AI / ML Model Lab ↗](https://aimlmodel.vercel.app/)**  
 Structured extraction, NLP, agent workflows and interactive AI experiments.
 
-**[NIU Connect ↗](https://niucampus.org/)**  
+**[NIU Campus ↗](https://niucampus.org/)**  
 Campus collaboration, events, study materials and student assistance.
 
 <sub>Application repositories are private; public demos are linked above.</sub>
