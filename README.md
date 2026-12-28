@@ -9,7 +9,9 @@
 <p align="center"><b>B.Tech Computer Science & Engineering · India · Class of 2027</b><br/>
 <a href="https://harshitshah.dev">Portfolio ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/harshit-shah--">LinkedIn ↗</a> &nbsp;·&nbsp; <a href="mailto:harshit840hs@gmail.com">Contact ↗</a></p>
 
-I build AI-enabled software with an interest in agent reliability, retrieval, developer tooling and testable systems.
+I build and maintain open-source tools for reliable AI systems, with a focus on agent evaluation, retrieval infrastructure, backend APIs and reproducible software testing. I care about the difference between a convincing demo and a verified engineering result.
+
+**Maintainer / engineering evidence:** [MIT-licensed AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) · [84 passing tests on main](https://github.com/tashudev/ai-engineering-toolkit/actions/runs/52069670870) · [TideRT Chroma backend merged upstream](https://github.com/tidert/tidert/pull/534) · [Anarlog shipped contribution](https://anarlog.so/changelog/desktop/2.0.22/).
 
 **[Follow @tashudev on GitHub](https://github.com/tashudev)** for reproducible AI-engineering experiments, practical agent-reliability tests, and open-source contribution updates.
 
@@ -19,17 +21,17 @@ I build AI-enabled software with an interest in agent reliability, retrieval, de
 
 | Project | Try it | Current status |
 | --- | --- | --- |
-| [AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) | [Run the durable recovery demo](https://github.com/tashudev/ai-engineering-toolkit#new-durable-tool-call-recovery) | MIT; 14 synthetic scenarios, 78 automated tests on main |
+| [AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) | [Run the durable recovery demo](https://github.com/tashudev/ai-engineering-toolkit#new-durable-tool-call-recovery) | MIT; 14 synthetic fault scenarios, 84 automated tests on main |
 | [Agent Reliability Arena](https://github.com/tashudev/agent-reliability-arena) | [Open the live evidence workbench](https://tashudev.github.io/agent-reliability-arena/) | Public experimental preview; captured Llama tool decisions, verified actual MCP effects |
-| [AI Engineering Interview Notes](https://github.com/tashudev/ai-engineering-interview-notes) | [Read the three original notebooks](https://github.com/tashudev/ai-engineering-interview-notes#read-the-pdfs) | 100 illustrated pages on main; additional 30 pages in review |
+| [AI Engineering Interview Notes](https://github.com/tashudev/ai-engineering-interview-notes) | [Read the notebooks and practice guides](https://github.com/tashudev/ai-engineering-interview-notes) | 166 illustrated pages, 78 practice prompts; eleven subject bundles |
 
-### Current work · December 27, 2026
+### Maintainer activity · December 28, 2026
 
-- Toolkit: durable SQLite recovery merged. [Quickcheck PR #7](https://github.com/tashudev/ai-engineering-toolkit/pull/7) and [external-adapter effect-contract verifier PR #8](https://github.com/tashudev/ai-engineering-toolkit/pull/8) are separate green draft reviews (84 and 87 automated tests, respectively); these are not merged releases.
+- Toolkit: durable SQLite recovery and [Quickcheck PR #7](https://github.com/tashudev/ai-engineering-toolkit/pull/7) merged. A dependency-free CLI verifies all 14 scripted faults; main has 84 passing tests. [Reusable adapter effect-contract PR #8](https://github.com/tashudev/ai-engineering-toolkit/pull/8) is a separate draft with 87 tests on its recorded baseline, not merged.
 - Arena: [hosted-model evidence PR #1](https://github.com/tashudev/agent-reliability-arena/pull/1) and [independent replay verifier PR #2](https://github.com/tashudev/agent-reliability-arena/pull/2) are separate green drafts. The verifier catches coordinated changes to result claims by replaying captured decisions over isolated MCP/SQLite. No new models are claimed for that replay.
-- Interview notes: [2027 field-notes PR #1](https://github.com/tashudev/ai-engineering-interview-notes/pull/1) preserves the existing 100 pages and adds six 5-page subject guides, 12 mock prompts and three runnable Python fixtures (14 tests, CI green).
+- Interview notes: [2027 field-notes PR #1](https://github.com/tashudev/ai-engineering-interview-notes/pull/1) merged, preserving 100 original pages and adding illustrated study experiments, local practice and eleven engineering subject bundles.
 
-**Want to contribute?** Run an existing fixture, report an unexpected result with the smallest reproducible input, or suggest a source-backed correction to the study notes. Please distinguish model behavior, runtime effects and test evidence. The provided reliability fixtures need no credentials or paid API access.
+**Want to contribute?** Start with the [toolkit's contributor guide and starter tasks](https://github.com/tashudev/ai-engineering-toolkit/blob/main/CONTRIBUTING.md#starter-contributions). Run an existing fixture, report an unexpected result with the smallest reproducible input, or suggest a source-backed correction to the study notes. Please distinguish model behavior, runtime effects and test evidence. The provided reliability fixtures need no credentials or paid API access.
 
 ---
 
@@ -42,6 +44,11 @@ I build AI-enabled software with an interest in agent reliability, retrieval, de
 ---
 
 ## 01 &nbsp; / &nbsp; Open-source engineering
+
+**TideRT / AI runtime infrastructure** · **Merged upstream [PR #534 ↗](https://github.com/tidert/tidert/pull/534)**  
+_Implemented Chroma v2 support behind the existing RAG backend interface: configuration, collection lifecycle, indexing, retrieval, source citations, deletion, and regression coverage._ Verified against a real Chroma 1.5.9 server with deterministic local embeddings and a scripted agent, and passed 462 targeted tests/subtests on the initial implementation. Final maintainer review and merge are recorded on the PR. Full-suite and Docker verification limitations are disclosed there.
+
+- Maintainer assigned [issue #449](https://github.com/tidert/tidert/issues/449) for deterministic end-to-end provider-failure testing. Assigned scope only; implementation and merge not yet claimed.
 
 **Anarlog / Voice infrastructure** · **Merged upstream via [PR #9308 ↗](https://github.com/fastrepl/anarlog/pull/9308)**  
 _Added Gemini Transcribe 1 model support, generation-specific live/recorded pairing and regression coverage._ The merged successor explicitly credits my work from [original PR #9244](https://github.com/fastrepl/anarlog/pull/9244). [Companion catalog PR #9](https://github.com/fastrepl/model-catalog/pull/9) remains open with both review findings resolved; 21/21 tests, schema validation and build passed. The Gemini transcription support shipped in [Anarlog Desktop v2.0.22](https://anarlog.so/changelog/desktop/2.0.22/), which credits my previous GitHub handle.
@@ -57,8 +64,8 @@ _Bounded concurrent ingestion with deterministic ordering and failure isolation.
 
 - **3,314 → 2,237 ms** in a controlled loopback fixture with unchanged call count and peak concurrency. Real-model benchmark pending.
 
-**DVARA AI Gateway** · [PR #549 ↗](https://github.com/dvarahq/dvara-ai-gateway/pull/549) · Open, awaiting review  
-_Locale-independent A2A repository searches in Java._ Six failing regressions reproduced under Turkish locale; after the fix, 614 tests passed and one skipped across the requested Maven reactor. Hosted CI requires maintainer action; no merge claimed.
+**DVARA AI Gateway** · [PR #549 ↗](https://github.com/dvarahq/dvara-ai-gateway/pull/549) · Open, waiting for upstream dependency  
+_Locale-independent A2A repository searches in Java._ Six failing regressions reproduced under Turkish locale; after the fix, 614 tests passed and one skipped across the requested Maven reactor. The maintainer confirmed that an upstream dependency change must land first; no merge claimed.
 
 **Technical proposals awaiting maintainer feedback** (not merged work):
 - [LiteLLM #61602](https://github.com/BerriAI/litellm/issues/61602) — capacity-aware routing and opt-in quota reserves.
@@ -71,7 +78,7 @@ _Locale-independent A2A repository searches in Java._ Six failing regressions re
 > [**Read the engineering case notes →**](./ENGINEERING.md)  
 > Problem, architecture diagrams, regression strategy, measured evidence and limitations.
 
-<sub>Status as of December 26, 2026: Anarlog successor #9308 merged into main; the original PR #9244 was closed in favor of the merged successor; companion catalog PR #9 and other listed proposals are open or draft. Benchmarks use controlled fixtures, not production traffic. Selected work developed with AI assistance; see linked PRs for full verification and disclosures.</sub>
+<sub>Status as of December 28, 2026: TideRT #534 merged; Anarlog #9308 merged and credited the previous contribution. DVARA #549 waits on an upstream dependency. Open and draft items are not merged contributions. Benchmarks use controlled fixtures, not production traffic. Selected work was developed with AI assistance; linked PRs document limitations and disclosures.</sub>
 
 ---
 
@@ -101,7 +108,7 @@ I am studying reliable AI systems through reproducible experiments: retrieval qu
 
 ## 05 &nbsp; / &nbsp; Technical focus
 
-`Python` &nbsp; `TypeScript` &nbsp; `React` &nbsp; `Node.js` &nbsp; `SQL`
+`Python` &nbsp; `Go` &nbsp; `Java` &nbsp; `TypeScript` &nbsp; `React` &nbsp; `Node.js` &nbsp; `SQL`
 
 Tool calling · RAG · Structured outputs · Regression testing · Bounded concurrency · API contracts · CI · Reproducible evaluation
 
