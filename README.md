@@ -11,7 +11,7 @@
 
 I build and maintain open-source tools for reliable AI systems, with a focus on agent evaluation, retrieval infrastructure, backend APIs and reproducible software testing. I care about the difference between a convincing demo and a verified engineering result.
 
-**Maintainer / engineering evidence:** [MIT-licensed AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) · [84 passing tests on main](https://github.com/tashudev/ai-engineering-toolkit/actions/runs/52069670870) · [TideRT Chroma backend merged upstream](https://github.com/tidert/tidert/pull/534) · [Anarlog shipped contribution](https://anarlog.so/changelog/desktop/2.0.22/).
+**Maintainer / engineering evidence:** [MIT-licensed AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) · [99 passing tests on main](https://github.com/tashudev/ai-engineering-toolkit/actions/runs/52229584840) · [v0.1.0 experimental release](https://github.com/tashudev/ai-engineering-toolkit/releases/tag/v0.1.0) · [TideRT Chroma backend merged upstream](https://github.com/tidert/tidert/pull/534) · [Anarlog shipped contribution](https://anarlog.so/changelog/desktop/2.0.22/).
 
 **[Follow @tashudev on GitHub](https://github.com/tashudev)** for reproducible AI-engineering experiments, practical agent-reliability tests, and open-source contribution updates.
 
@@ -21,13 +21,13 @@ I build and maintain open-source tools for reliable AI systems, with a focus on 
 
 | Project | Try it | Current status |
 | --- | --- | --- |
-| [AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) | [Run the durable recovery demo](https://github.com/tashudev/ai-engineering-toolkit#new-durable-tool-call-recovery) | MIT; 14 synthetic fault scenarios, 84 automated tests on main |
+| [AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) | [Run the durable recovery demo](https://github.com/tashudev/ai-engineering-toolkit#new-durable-tool-call-recovery) | MIT; 14 synthetic fault scenarios, 99 automated tests; v0.1.0 experimental package |
 | [Agent Reliability Arena](https://github.com/tashudev/agent-reliability-arena) | [Open the live evidence workbench](https://tashudev.github.io/agent-reliability-arena/) | Public experimental preview; captured Llama tool decisions, verified actual MCP effects |
 | [AI Engineering Interview Notes](https://github.com/tashudev/ai-engineering-interview-notes) | [Read the notebooks and practice guides](https://github.com/tashudev/ai-engineering-interview-notes) | 166 illustrated pages, 78 practice prompts; eleven subject bundles |
 
 ### Maintainer activity · December 28, 2026
 
-- Toolkit: durable SQLite recovery and [Quickcheck PR #7](https://github.com/tashudev/ai-engineering-toolkit/pull/7) merged. A dependency-free CLI verifies all 14 scripted faults; main has 84 passing tests. [Reusable adapter effect-contract PR #8](https://github.com/tashudev/ai-engineering-toolkit/pull/8) is a separate draft with 87 tests on its recorded baseline, not merged.
+- Toolkit: durable SQLite recovery, [Quickcheck PR #7](https://github.com/tashudev/ai-engineering-toolkit/pull/7), and [reusable adapter PR #8](https://github.com/tashudev/ai-engineering-toolkit/pull/8) merged. [v0.1.0](https://github.com/tashudev/ai-engineering-toolkit/releases/tag/v0.1.0) is an experimental installable package and CLI: 99 tests, hosted Python 3.11/3.12 CI, and an independent sample consumer built and executed from a clean wheel. The deliberate duplicate-effect defect failed 2/3 steps before correction; all 3/3 pass afterward. [Community validation task](https://github.com/tashudev/ai-engineering-toolkit/issues/9) open for genuine feedback; no external adoption claimed.
 - Arena: [hosted-model evidence PR #1](https://github.com/tashudev/agent-reliability-arena/pull/1) and [independent replay verifier PR #2](https://github.com/tashudev/agent-reliability-arena/pull/2) are separate green drafts. The verifier catches coordinated changes to result claims by replaying captured decisions over isolated MCP/SQLite. No new models are claimed for that replay.
 - Interview notes: [2027 field-notes PR #1](https://github.com/tashudev/ai-engineering-interview-notes/pull/1) merged, preserving 100 original pages and adding illustrated study experiments, local practice and eleven engineering subject bundles.
 
