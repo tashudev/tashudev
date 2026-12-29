@@ -1,0 +1,55 @@
+{
+  "sdk": "0.30.0",
+  "python": "3.12.16",
+  "platform": "Linux",
+  "cases": [
+    {
+      "mode": "control",
+      "configured_idle_timeout_s": 0.2,
+      "status": "completed",
+      "events": [
+        "{\"control\":\"ok\"}"
+      ],
+      "elapsed_s": 0.083
+    },
+    {
+      "mode": "descendant",
+      "configured_idle_timeout_s": 0.2,
+      "status": "runtime_error",
+      "error": "Codex stream idle for 0.2 seconds.",
+      "elapsed_s": 1.892
+    },
+    {
+      "mode": "control",
+      "configured_idle_timeout_s": 0.2,
+      "status": "completed",
+      "events": [
+        "{\"control\":\"ok\"}"
+      ],
+      "elapsed_s": 0.085
+    },
+    {
+      "mode": "descendant",
+      "configured_idle_timeout_s": 0.2,
+      "status": "runtime_error",
+      "error": "Codex stream idle for 0.2 seconds.",
+      "elapsed_s": 1.873
+    },
+    {
+      "mode": "control",
+      "configured_idle_timeout_s": 0.2,
+      "status": "completed",
+      "events": [
+        "{\"control\":\"ok\"}"
+      ],
+      "elapsed_s": 0.107
+    },
+    {
+      "mode": "descendant",
+      "configured_idle_timeout_s": 0.2,
+      "status": "runtime_error",
+      "error": "Codex stream idle for 0.2 seconds.",
+      "elapsed_s": 1.926
+    }
+  ]
+}
