@@ -11,7 +11,7 @@
 
 I build and maintain open-source tools for reliable AI systems, with a focus on agent evaluation, retrieval infrastructure, backend APIs and reproducible software testing. I care about the difference between a convincing demo and a verified engineering result.
 
-**Maintainer / engineering evidence:** [MIT-licensed AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) · [99 passing tests on main](https://github.com/tashudev/ai-engineering-toolkit/actions/runs/52229584840) · [v0.1.0 experimental release](https://github.com/tashudev/ai-engineering-toolkit/releases/tag/v0.1.0) · [TideRT Chroma backend merged upstream](https://github.com/tidert/tidert/pull/534) · [Anarlog shipped contribution](https://anarlog.so/changelog/desktop/2.0.22/).
+**Start with evidence:** [Run a no-key reliability experiment](https://github.com/tashudev/ai-engineering-toolkit#new-durable-tool-call-recovery) · [Review a merged upstream Go contribution](https://github.com/tidert/tidert/pull/534) · [Inspect a shipped transcription contribution](https://anarlog.so/changelog/desktop/2.0.22/) · [Try a working product](https://assist-ledger-app.vercel.app/).
 
 **[Follow @tashudev on GitHub](https://github.com/tashudev)** for reproducible AI-engineering experiments, practical agent-reliability tests, and open-source contribution updates.
 
@@ -34,7 +34,7 @@ I build and maintain open-source tools for reliable AI systems, with a focus on 
 
 **Try the engineering, not just the interface.** In BriefReady, revise a requirement and inspect which approved decisions reopen. In DelayLens, replay a sample batch, adjust review capacity, and inspect the resulting risk ranking and model evidence.
 
-<sub>AI-assisted builds. BriefReady Round 2 submission received; organizer eligibility clarification pending. DelayLens qualified for Round 3; final submission pending. Historical/synthetic evaluations are not independent customer validation. Public snapshots are preserved exactly for event review; no prize or adoption claim.</sub>
+<sub>AI-assisted builds. BriefReady Round 2 submission received; organizer eligibility clarification pending. DelayLens Round 2 submission received; selection decision pending. Historical/synthetic evaluations are not independent customer validation. Public snapshots are preserved exactly for event review; no prize or adoption claim.</sub>
 
 ### Maintainer activity · December 29, 2026
 
@@ -61,7 +61,10 @@ I build and maintain open-source tools for reliable AI systems, with a focus on 
 **TideRT / AI runtime infrastructure** · **Merged upstream [PR #534 ↗](https://github.com/tidert/tidert/pull/534)**  
 _Implemented Chroma v2 support behind the existing RAG backend interface: configuration, collection lifecycle, indexing, retrieval, source citations, deletion, and regression coverage._ Verified against a real Chroma 1.5.9 server with deterministic local embeddings and a scripted agent, and passed 462 targeted tests/subtests on the initial implementation. Final maintainer review and merge are recorded on the PR. Full-suite and Docker verification limitations are disclosed there.
 
-- Maintainer-assigned [issue #449](https://github.com/tidert/tidert/issues/449) → [draft PR #567](https://github.com/tidert/tidert/pull/567): deterministic six-case provider-failure injection, visible error/retry, durable conversation history and subsequent-turn recovery. Six runtime cases, six wire cases and a schedule test passed three local repeats; 13 existing regressions and Go vet passed. Observed `Retry-After` mismatch tracked separately in [issue #568](https://github.com/tidert/tidert/issues/568). Draft, pending upstream review; no merge or payment claimed.
+- Maintainer-assigned [issue #449](https://github.com/tidert/tidert/issues/449) → [draft PR #567](https://github.com/tidert/tidert/pull/567): deterministic six-case provider-failure injection, visible error/retry, durable conversation history and subsequent-turn recovery. Six runtime cases, six wire cases and a schedule test passed three local repeats; 13 existing regressions and Go vet passed. Observed `Retry-After` mismatch tracked separately in [issue #568](https://github.com/tidert/tidert/issues/568). Draft, pending upstream review; no merge or payment claimed. [Issue #568](https://github.com/tidert/tidert/issues/568) is separately maintainer-assigned; fix and verification are in progress.
+
+**Stigmer / MCP developer examples** · [Open PR #4321 ↗](https://github.com/stigmer/stigmer/pull/4321)  
+_A fictional ledger example with scoped HTTP access, paired entries, tool annotations and restart behavior._ 38 targeted tests passed; upstream CI awaits maintainer approval. Not merged.
 
 **Anarlog / Voice infrastructure** · **Successor merged upstream [PR #9308 ↗](https://github.com/fastrepl/anarlog/pull/9308)**  
 _Added Gemini Transcribe 1 model support, generation-specific live/recorded pairing and regression coverage._ My [original PR #9244](https://github.com/fastrepl/anarlog/pull/9244) was closed without merge; the merged successor #9308 explicitly credits that work. [Companion catalog PR #9](https://github.com/fastrepl/model-catalog/pull/9) remains open with both review findings resolved; 21/21 tests, schema validation and build passed. The Gemini transcription support shipped in [Anarlog Desktop v2.0.22](https://anarlog.so/changelog/desktop/2.0.22/), which credits my previous GitHub handle.
@@ -101,7 +104,7 @@ _Locale-independent A2A repository searches in Java._ Six failing regressions re
 Delivery evidence, software telemetry and release verification workflows.
 
 **[AI / ML Model Lab ↗](https://aimlmodel.vercel.app/)**  
-Structured extraction, NLP, agent workflows and interactive AI experiments.
+Structured extraction, NLP, agent workflows and interactive AI experiments. [DevHunt listing](https://devhunt.org/tool/model-lab-fieldnotes) · [Peerlist project](https://peerlist.io/harshit840hs/project/aiml-model-lab-fieldnotes).
 
 **[NIU Campus ↗](https://niucampus.org/)**  
 Campus collaboration, events, study materials and student assistance.
