@@ -25,6 +25,17 @@ I build and maintain open-source tools for reliable AI systems, with a focus on 
 | [MCP Compatibility Lab](https://github.com/tashudev/mcp-compat-lab) | [Install and reproduce SDK checks](https://github.com/tashudev/mcp-compat-lab#real-sdk-compatibility) | MIT; AI-assisted maintainer project, v0.2.0; three official SDK/profile checks, 14 regression groups, CI verified |
 | [AI Engineering Interview Notes](https://github.com/tashudev/ai-engineering-interview-notes) | [Read the notebooks and practice guides](https://github.com/tashudev/ai-engineering-interview-notes) | 780 illustrated pages, 78 practice prompts; eleven subject bundles plus one advanced notebook |
 
+### Featured builds · Hackathon engineering
+
+| Project | Engineering focus | Explore |
+| --- | --- | --- |
+| **BriefReady** · HackTheFuture | Evidence-linked requirements, human approval gates, revision-aware scope and acceptance checks. Verified build: 178 unit/API/focused tests and 26 browser regression groups. | [Live demo](https://project-cwhoz.vercel.app/) · [Source snapshot](https://github.com/tashudev/briefready-hackthefuture-r2-submission) |
+| **DelayLens** · OpenVerse '26 | Shipment-delay prediction, chronological ML evaluation, capacity-aware review queue, drift analysis and custom CSV training. Historical DataCo dataset: 65,752 aggregated orders; 10/10 live API checks on Dec 29. | [Live demo](https://delaylens-ml.vercel.app/) · [Source & trained models](https://github.com/tashudev/delaylens-openverse-r2-submission) |
+
+**Try the engineering, not just the interface.** In BriefReady, revise a requirement and inspect which approved decisions reopen. In DelayLens, replay a sample batch, adjust review capacity, and inspect the resulting risk ranking and model evidence.
+
+<sub>AI-assisted builds. BriefReady Round 2 submission received; organizer eligibility clarification pending. DelayLens qualified for Round 3; final submission pending. Historical/synthetic evaluations are not independent customer validation. Public snapshots are preserved exactly for event review; no prize or adoption claim.</sub>
+
 ### Maintainer activity · December 29, 2026
 
 - Toolkit: durable SQLite recovery, [Quickcheck PR #7](https://github.com/tashudev/ai-engineering-toolkit/pull/7), and [reusable adapter PR #8](https://github.com/tashudev/ai-engineering-toolkit/pull/8) merged. [v0.1.0](https://github.com/tashudev/ai-engineering-toolkit/releases/tag/v0.1.0) is an experimental installable package and CLI: 99 tests, hosted Python 3.11/3.12 CI, and an independent sample consumer built and executed from a clean wheel. The deliberate duplicate-effect defect failed 2/3 steps before correction; all 3/3 pass afterward. [Community validation task](https://github.com/tashudev/ai-engineering-toolkit/issues/9) open for genuine feedback; no external adoption claimed.
