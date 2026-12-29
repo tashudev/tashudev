@@ -1,50 +1,35 @@
 # Harshit Shah (Tashu) · AI Engineering
 
-B.Tech CSE · India · Class of 2027 | [Portfolio](https://harshitshah.dev) · [LinkedIn](https://www.linkedin.com/in/harshit-shah--) · [GitHub](https://github.com/tashudev)
-
-**Focus:** AI infrastructure, retrieval, MCP, agent reliability, and reproducible engineering.
-
-## Verified upstream work
-
-| Contribution | Evidence |
-| --- | --- |
-| **TideRT — Chroma v2 RAG backend** | [Merged PR #534](https://github.com/tidert/tidert/pull/534). Real server integration, citations, lifecycle and regression tests. |
-| **Anarlog — Gemini Transcribe 1 support** | [Original contribution #9244](https://github.com/fastrepl/anarlog/pull/9244) was superseded; [merged successor #9308](https://github.com/fastrepl/anarlog/pull/9308) explicitly credits the work under my previous handle. [Shipped in desktop v2.0.22](https://anarlog.so/changelog/desktop/2.0.22/). |
-
-Selected work was developed with AI assistance; the linked contributions describe scope, results and limitations.
-
-## Featured engineering projects
-
-| Project | Start here | Proof |
-| --- | --- | --- |
-| [AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) | [Run the durable recovery demo](https://github.com/tashudev/ai-engineering-toolkit#new-durable-tool-call-recovery) | 14 synthetic failure cases, 99 automated tests; experimental MIT package. |
-| [MCP Compatibility Lab](https://github.com/tashudev/mcp-compat-lab) | [Install and reproduce SDK checks](https://github.com/tashudev/mcp-compat-lab#real-sdk-compatibility) | AI-assisted v0.2.0; three official SDK/profile tests, 14 regression groups, [merged PR #5](https://github.com/tashudev/mcp-compat-lab/pull/5). |
-| [AI Engineering Interview Notes](https://github.com/tashudev/ai-engineering-interview-notes) | [Read and practice](https://github.com/tashudev/ai-engineering-interview-notes) | Eleven subject bundles, 166 illustrated pages, 78 practice drills. |
+**GitHub:** [@tashudev](https://github.com/tashudev) · **Portfolio:** [harshitshah.dev](https://harshitshah.dev)
 
 <div align="center">
-<img src="./assets/engineering-profile.svg" width="760" alt="Harshit Shah — reliable AI and reproducible engineering." />
+<img src="./assets/engineering-profile.svg" width="960" alt="Harshit Shah — AI engineering and open source; reliable AI, reproducible engineering." />
 </div>
 
-## Applied projects
+<p align="center"><b>B.Tech Computer Science & Engineering · India · Class of 2027</b><br/>
+<a href="https://harshitshah.dev">Portfolio ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/harshit-shah--">LinkedIn ↗</a> &nbsp;·&nbsp; <a href="mailto:harshit840hs@gmail.com">Contact ↗</a></p>
 
-- [Assist Ledger](https://assist-ledger-app.vercel.app/) — delivery evidence and release verification.
-- [AI / ML Model Lab](https://aimlmodel.vercel.app/) — NLP, agent workflows and model experiments.
-- [NIU Campus](https://niucampus.org/) — campus collaboration and student resources.
+I build and maintain open-source tools for reliable AI systems, with a focus on agent evaluation, retrieval infrastructure, backend APIs and reproducible software testing. I care about the difference between a convincing demo and a verified engineering result.
 
-Application source repositories stay private; the public demos are linked.
+**Maintainer / engineering evidence:** [MIT-licensed AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) · [99 passing tests on main](https://github.com/tashudev/ai-engineering-toolkit/actions/runs/52229584840) · [v0.1.0 experimental release](https://github.com/tashudev/ai-engineering-toolkit/releases/tag/v0.1.0) · [TideRT Chroma backend merged upstream](https://github.com/tidert/tidert/pull/534) · [Anarlog shipped contribution](https://anarlog.so/changelog/desktop/2.0.22/).
 
-## Contribute or reproduce
+**[Follow @tashudev on GitHub](https://github.com/tashudev)** for reproducible AI-engineering experiments, practical agent-reliability tests, and open-source contribution updates.
 
-Try an existing test and report an unexpected result with the smallest reproducible input. [Toolkit starter tasks](https://github.com/tashudev/ai-engineering-toolkit/blob/main/CONTRIBUTING.md#starter-contributions) · [MCP Lab issues](https://github.com/tashudev/mcp-compat-lab/issues) · [Engineering case notes](./ENGINEERING.md).
+---
 
-<details>
-<summary><b>Detailed engineering evidence, PRs and research</b> — expand for technical context</summary>
+## Start here · Featured AI engineering projects
+
+| Project | Try it | Current status |
+| --- | --- | --- |
+| [AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) | [Run the durable recovery demo](https://github.com/tashudev/ai-engineering-toolkit#new-durable-tool-call-recovery) | MIT; 14 synthetic fault scenarios, 99 automated tests; v0.1.0 experimental package |
+| [MCP Compatibility Lab](https://github.com/tashudev/mcp-compat-lab) | [Install and reproduce SDK checks](https://github.com/tashudev/mcp-compat-lab#real-sdk-compatibility) | MIT; AI-assisted maintainer project, v0.2.0; three official SDK/profile checks, 14 regression groups, CI verified |
+| [AI Engineering Interview Notes](https://github.com/tashudev/ai-engineering-interview-notes) | [Read the notebooks and practice guides](https://github.com/tashudev/ai-engineering-interview-notes) | 780 illustrated pages, 78 practice prompts; eleven subject bundles plus one advanced notebook |
 
 ### Maintainer activity · December 29, 2026
 
 - Toolkit: durable SQLite recovery, [Quickcheck PR #7](https://github.com/tashudev/ai-engineering-toolkit/pull/7), and [reusable adapter PR #8](https://github.com/tashudev/ai-engineering-toolkit/pull/8) merged. [v0.1.0](https://github.com/tashudev/ai-engineering-toolkit/releases/tag/v0.1.0) is an experimental installable package and CLI: 99 tests, hosted Python 3.11/3.12 CI, and an independent sample consumer built and executed from a clean wheel. The deliberate duplicate-effect defect failed 2/3 steps before correction; all 3/3 pass afterward. [Community validation task](https://github.com/tashudev/ai-engineering-toolkit/issues/9) open for genuine feedback; no external adoption claimed.
 - MCP Lab: [v0.2.0 interoperability PR #5](https://github.com/tashudev/mcp-compat-lab/pull/5) merged; three actual local official Python SDK/profile smoke checks, independent zero-invocation test, and eight CI jobs passed. [TypeScript SDK contributor task](https://github.com/tashudev/mcp-compat-lab/issues/6) open. No external adoption claimed.
-- Interview notes: [2027 field-notes PR #1](https://github.com/tashudev/ai-engineering-interview-notes/pull/1) merged, preserving 100 original pages and adding illustrated study experiments, local practice and eleven engineering subject bundles.
+- Interview notes: [2027 field-notes PR #1](https://github.com/tashudev/ai-engineering-interview-notes/pull/1) and [expanded editions PR #4](https://github.com/tashudev/ai-engineering-interview-notes/pull/4) merged, preserving 100 original pages and expanding the public illustrated collection to 780 pages.
 
 **Want to contribute?** Start with the [toolkit's contributor guide and starter tasks](https://github.com/tashudev/ai-engineering-toolkit/blob/main/CONTRIBUTING.md#starter-contributions). Run an existing fixture, report an unexpected result with the smallest reproducible input, or suggest a source-backed correction to the study notes. Please distinguish model behavior, runtime effects and test evidence. The provided reliability fixtures need no credentials or paid API access.
 
@@ -66,8 +51,8 @@ _Implemented Chroma v2 support behind the existing RAG backend interface: config
 
 - Maintainer-assigned [issue #449](https://github.com/tidert/tidert/issues/449) → [draft PR #567](https://github.com/tidert/tidert/pull/567): deterministic six-case provider-failure injection, visible error/retry, durable conversation history and subsequent-turn recovery. Six runtime cases, six wire cases and a schedule test passed three local repeats; 13 existing regressions and Go vet passed. Observed `Retry-After` mismatch tracked separately in [issue #568](https://github.com/tidert/tidert/issues/568). Draft, pending upstream review; no merge or payment claimed.
 
-**Anarlog / Voice infrastructure** · **Merged upstream via [PR #9308 ↗](https://github.com/fastrepl/anarlog/pull/9308)**  
-_Added Gemini Transcribe 1 model support, generation-specific live/recorded pairing and regression coverage._ The merged successor explicitly credits my work from [original PR #9244](https://github.com/fastrepl/anarlog/pull/9244). [Companion catalog PR #9](https://github.com/fastrepl/model-catalog/pull/9) remains open with both review findings resolved; 21/21 tests, schema validation and build passed. The Gemini transcription support shipped in [Anarlog Desktop v2.0.22](https://anarlog.so/changelog/desktop/2.0.22/), which credits my previous GitHub handle.
+**Anarlog / Voice infrastructure** · **Successor merged upstream [PR #9308 ↗](https://github.com/fastrepl/anarlog/pull/9308)**  
+_Added Gemini Transcribe 1 model support, generation-specific live/recorded pairing and regression coverage._ My [original PR #9244](https://github.com/fastrepl/anarlog/pull/9244) was closed without merge; the merged successor #9308 explicitly credits that work. [Companion catalog PR #9](https://github.com/fastrepl/model-catalog/pull/9) remains open with both review findings resolved; 21/21 tests, schema validation and build passed. The Gemini transcription support shipped in [Anarlog Desktop v2.0.22](https://anarlog.so/changelog/desktop/2.0.22/), which credits my previous GitHub handle.
 
 **ClickHouse / Loom** · [Draft PR #6928 ↗](https://github.com/ClickHouse/loom/pull/6928)  
 _Bounded memory-search queries that preserve code anchors._
@@ -94,18 +79,40 @@ _Locale-independent A2A repository searches in Java._ Six failing regressions re
 > [**Read the engineering case notes →**](./ENGINEERING.md)  
 > Problem, architecture diagrams, regression strategy, measured evidence and limitations.
 
-<sub>Status as of December 28, 2026: TideRT #534 merged; Anarlog #9308 merged and credited the previous contribution. DVARA #549 waits on an upstream dependency. Open and draft items are not merged contributions. Benchmarks use controlled fixtures, not production traffic. Selected work was developed with AI assistance; linked PRs document limitations and disclosures.</sub>
+<sub>Status as of December 29, 2026: TideRT #534 merged; Anarlog #9244 closed without merge, while #9308 merged and credited the previous contribution. DVARA #549 waits on an upstream dependency. Open and draft items are not merged contributions. Benchmarks use controlled fixtures, not production traffic. Selected work was developed with AI assistance; linked PRs document limitations and disclosures.</sub>
 
 ---
 
-## Research and learning
+## 02 &nbsp; / &nbsp; Products
+
+**[Assist Ledger ↗](https://assist-ledger-app.vercel.app/)**  
+Delivery evidence, software telemetry and release verification workflows.
+
+**[AI / ML Model Lab ↗](https://aimlmodel.vercel.app/)**  
+Structured extraction, NLP, agent workflows and interactive AI experiments.
+
+**[NIU Campus ↗](https://niucampus.org/)**  
+Campus collaboration, events, study materials and student assistance.
+
+<sub>Application repositories are private; public demos are linked above.</sub>
+
+## 03 &nbsp; / &nbsp; Research &amp; learning
 
 **Published research:** [Adaptive Hybrid Intelligence Framework for Proactive Cross-Border Fraud Detection in Electronic Transaction Ecosystems](https://www.jsiar.com/JSIAR-O-25-10250.html) · JSIAR, October 2025 · Co-author (second author).
 
-### Technical focus
+I am studying reliable AI systems through reproducible experiments: retrieval quality, structured outputs, model evaluation, failure recovery, and asynchronous API contracts. I keep the scope and limitations visible alongside any measured results.
 
-Python · Go · Java · TypeScript · React · Node.js · SQL. Tool calling, RAG, structured outputs, bounded concurrency, API contracts, CI, evaluation.
+## 04 &nbsp; / &nbsp; Engineering resources
 
-</details>
+- [**AI Engineering Toolkit**](https://github.com/tashudev/ai-engineering-toolkit) — model selection, architecture, evaluation and example recipes.
+- [**AI Engineering Interview Notes**](https://github.com/tashudev/ai-engineering-interview-notes) — visual notebooks on LLMs, agents and system design.
 
-<p align="center"><sub>BUILD THOUGHTFULLY · VERIFY BEHAVIOR · DOCUMENT EVIDENCE</sub></p>
+## 05 &nbsp; / &nbsp; Technical focus
+
+`Python` &nbsp; `Go` &nbsp; `Java` &nbsp; `TypeScript` &nbsp; `React` &nbsp; `Node.js` &nbsp; `SQL`
+
+Tool calling · RAG · Structured outputs · Regression testing · Bounded concurrency · API contracts · CI · Reproducible evaluation
+
+Interested in AI infrastructure and reliable agent systems. Open to focused code review, engineering discussions, mentorship, and remote part-time AI/software engineering opportunities.
+
+<p align="center"><sub>BUILD THOUGHTFULLY &nbsp; / &nbsp; VERIFY BEHAVIOR &nbsp; / &nbsp; DOCUMENT EVIDENCE</sub></p>
